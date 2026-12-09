@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+.aws/
+.kube/
+kubeconfig
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
